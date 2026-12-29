@@ -26,5 +26,7 @@ Independently completed a hands-on virtualization project using Proxmox VE 8.
 
 Video demonstration:
 
-https://drive.google.com/file/d/1ScjONbIsmHTggn1zpH906Ylrzcb1Xd1h/view?usp=sharing
+## Project Demonstration
+
+[Watch the Proxmox VE 8 Project Demonstration](https://drive.google.com/file/d/1ScjONbIsmHTggn1zpH906Ylrzcb1Xd1h/view?usp=sharing)
 
